@@ -94,7 +94,7 @@ defusedxml==0.7.1
 Deprecated==1.2.15
 deprecation==2.1.0
 dill==0.3.8
-diskcache==5.6.3
+diskcache==5.6.4
 distlib==0.3.9
 distro==1.9.0
 dm-tree==0.1.8
