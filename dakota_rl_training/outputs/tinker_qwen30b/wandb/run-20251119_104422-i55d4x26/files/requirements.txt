@@ -104,7 +104,7 @@ dnspython==2.9.2
 docker==7.1.0
 docker-pycreds==0.4.0
 docstring_parser==0.16
-docutils==0.22
+docutils==0.23.1
 dol==0.3.20
 dropbox==12.0.2
 duckduckgo_search==7.2.0
@@ -286,7 +286,7 @@ license-expression==30.4.4
 lightning-utilities==0.14.3
 limits==5.6.0
 linkify-it-py==2.0.3
-litellm==1.109.0.dev1
+litellm==1.116.0.dev1
 llvmlite==0.45.1
 locket==1.0.0
 loguru==0.7.3
@@ -359,7 +359,7 @@ optax==0.1.7
 optree==0.13.1
 opt_einsum==3.4.0
 orbax-checkpoint==0.1.6
-orjson==3.11.6
+orjson==3.13.0
 ormsgpack==1.9.1
 outcome==1.3.0.post0
 packageurl-python==0.17.5
