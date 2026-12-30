@@ -139,7 +139,7 @@ git-filter-repo==2.47.0
 glcontext==3.0.0
 google==3.0.0
 googleapis-common-protos==1.65.0
-google-adk==0.1.0
+google-adk==2.5.0
 google-ai-generativelanguage==0.6.10
 google-api-core==2.24.0
 google-api-python-client==2.166.0
